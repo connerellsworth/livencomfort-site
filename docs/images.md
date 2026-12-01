@@ -1,6 +1,6 @@
 # Photo plan
 
-All three Our Story photos, the Home hero and the three Home shelf cards are in; `img.ph` and `.ph--focus-top` are now in `site.css`. Every other photo slot is a green placeholder box with an HTML comment above it naming the future file, for example `<!-- PHOTO: images/home-hero-interior.jpg -->`. Search the HTML for `PHOTO:` to find them all.
+All 12 photo slots are filled (Dec 1, 2026). Seasonal swaps to make later: story-annie (Halloween), insta-3 (spring bunny tree), insta-4 (Hello Fall candle); `img.ph` and `.ph--focus-top` are now in `site.css`. Every other photo slot is a green placeholder box with an HTML comment above it naming the future file, for example `<!-- PHOTO: images/home-hero-interior.jpg -->`. Search the HTML for `PHOTO:` to find them all.
 
 The file names below use `.jpg` to match those comments. When you export, save WebP (for example `home-hero-interior.webp`) and use that name in the `<img>` tag.
 
