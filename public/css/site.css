@@ -366,6 +366,15 @@ address { font-style: normal; }
   border-radius: var(--radius-tile);
 }
 
+/* Real photos keep the slot size of the placeholder they replace */
+img.ph {
+  display: block;
+  width: 100%;
+  padding: 0;
+  object-fit: cover;
+}
+.ph--focus-top { object-position: 50% 0%; }
+
 @media (max-width: 760px) {
   .ph--hero { --ph-h: 360px; }
   .ph--wide { --ph-h: 300px; }

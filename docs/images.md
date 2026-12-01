@@ -1,6 +1,6 @@
 # Photo plan
 
-No real photos are on the site yet. Every photo slot is a green placeholder box with an HTML comment above it naming the future file, for example `<!-- PHOTO: images/home-hero-interior.jpg -->`. Search the HTML for `PHOTO:` to find them all.
+Two real photos are in (Our Story storefront and maker goods); `img.ph` and `.ph--focus-top` are now in `site.css`. Every other photo slot is a green placeholder box with an HTML comment above it naming the future file, for example `<!-- PHOTO: images/home-hero-interior.jpg -->`. Search the HTML for `PHOTO:` to find them all.
 
 The file names below use `.jpg` to match those comments. When you export, save WebP (for example `home-hero-interior.webp`) and use that name in the `<img>` tag.
 
@@ -16,8 +16,8 @@ All files go in `public/images/`.
 | home-seasonal.jpg | Home, "Seasonal treasures" card | about 300 x 260 | 900 px wide, WebP | Barbara's photo of felt mice ornaments and holiday display |
 | home-barbara-corgi.jpg | Home, "The shop of my life's dream" | about 552 x 440 (full width x 360) | 1600 px wide, WebP | Barbara and Annie in the shop. Suggested alt text: "Barbara and her corgi Annie in the shop". Barbara must approve her own photo |
 | insta-1.jpg to insta-4.jpg | Home, "New in the shop" | square, about 275 x 275 | 900 px square, WebP | Barbara's own Instagram posts, saved as images (no embed). Use only photos she took or has rights to |
-| story-storefront.jpg | Our Story, full width | 1160 x 480 (full width x 300) | 1600 px wide, WebP | Storefront on Main Street. Barbara's photo |
-| story-makers.jpg | Our Story, left of pair | about 566 x 340 | 900 px wide, WebP | Maker goods (Erin Flett bags). Barbara's photo; check the maker is happy to be shown |
+| story-storefront.jpg | Our Story, full width | 1160 x 480 (full width x 300) | 1600 px wide, WebP | Done: story-storefront.webp (1600 x 1159, cropped from the porch shot, shown from the top with `.ph--focus-top`) |
+| story-makers.jpg | Our Story, left of pair | about 566 x 340 | 900 px wide, WebP | Done: story-makers.webp (900 x 540), Loré Pemberton puzzles in the trunk instead of Erin Flett bags |
 | story-barbara-corgi.jpg | Our Story, right of pair | about 566 x 340 | 900 px wide, WebP | Barbara and Annie. Suggested alt text: "Barbara and her corgi Annie in the shop". Barbara must approve |
 | og-image.jpg | Social share image (all pages) | 1200 x 630 | 1200 x 630 JPG, under 300 KB | Usually the storefront or hero photo, cropped. Referenced in every page's Open Graph tags but not created yet |
 
