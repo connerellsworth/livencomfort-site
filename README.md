@@ -99,14 +99,10 @@ There are no text placeholders on the live pages right now. New ones go in a `<s
 
 The Easy Eco Tips quote on Our Story was removed pending permission to quote it. It can be restored from commit ca47fc8 (`public/our-story/index.html`, the `<figure class="quote-card">` block).
 
-Real photos so far: `story-storefront.webp` and `story-makers.webp` (Loré Pemberton puzzles) and `story-annie.webp` (Annie in her Halloween costume, caption now just Annie) on Our Story. Remaining photo slots (green boxes, each marked with a `<!-- PHOTO: ... -->` comment). Sizes, export settings and how to add them are in `docs/images.md`.
+Real photos so far: `story-storefront.webp` and `story-makers.webp` (Loré Pemberton puzzles) and `story-annie.webp` (Annie in her Halloween costume, caption now just Annie) on Our Story, plus the Home hero and all three shelf cards (`home-*.webp`). Remaining photo slots (green boxes, each marked with a `<!-- PHOTO: ... -->` comment). Sizes, export settings and how to add them are in `docs/images.md`.
 
 | Page | File | Photo |
 |---|---|---|
-| Home | `public/index.html` | images/home-hero-interior.jpg |
-| Home | `public/index.html` | images/home-handmade.jpg |
-| Home | `public/index.html` | images/home-stationery.jpg |
-| Home | `public/index.html` | images/home-seasonal.jpg |
 | Home | `public/index.html` | images/home-barbara-corgi.jpg |
 | Home | `public/index.html` | images/insta-1.jpg to insta-4.jpg |
 
