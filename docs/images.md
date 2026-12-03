@@ -2,6 +2,8 @@
 
 All 12 photo slots are filled (Dec 1, 2026). Seasonal swaps to make later: story-annie (Halloween), insta-3 (spring bunny tree), insta-4 (Hello Fall candle); `img.ph` and `.ph--focus-top` are now in `site.css`. Every other photo slot is a green placeholder box with an HTML comment above it naming the future file, for example `<!-- PHOTO: images/home-hero-interior.jpg -->`. Search the HTML for `PHOTO:` to find them all.
 
+Holiday swap (Dec 3, 2026): Home now uses Barbara's holiday shop photos: home-hero-holiday.webp (hero), home-seasonal-holiday.webp (Seasonal treasures card), insta-holiday-window.webp and insta-holiday-hutch.webp (New in the shop tiles 3 and 4, replacing the spring bunny and Hello Fall tiles). The previous files (home-hero-interior.webp, home-seasonal.webp, insta-3.webp, insta-4.webp) stay in `public/images/` so the hero and Seasonal card can be switched back after the holidays.
+
 The file names below use `.jpg` to match those comments. When you export, save WebP (for example `home-hero-interior.webp`) and use that name in the `<img>` tag.
 
 ## Expected files
