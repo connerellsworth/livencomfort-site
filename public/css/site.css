@@ -376,8 +376,8 @@ img.ph {
 .ph--focus-top { object-position: 50% 0%; }
 /* Portrait photo in a landscape slot: same height, narrower, never cropped */
 img.ph--portrait {
-  width: auto;
-  max-width: 100%;
+  width: min(100%, calc(var(--ph-h) * 3 / 4));
+  height: auto;
   aspect-ratio: 3 / 4;
   margin-inline: auto;
 }
