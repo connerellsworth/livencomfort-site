@@ -374,6 +374,13 @@ img.ph {
   object-fit: cover;
 }
 .ph--focus-top { object-position: 50% 0%; }
+/* Portrait photo in a landscape slot: same height, narrower, never cropped */
+img.ph--portrait {
+  width: auto;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  margin-inline: auto;
+}
 
 @media (max-width: 760px) {
   .ph--hero { --ph-h: 360px; }

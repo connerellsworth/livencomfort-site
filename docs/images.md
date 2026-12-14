@@ -6,6 +6,8 @@ Holiday swap (Dec 3, 2026): Home now uses Barbara's holiday shop photos: home-he
 
 Dec 8, 2026 swap: Home "Meet Barbara" photo is now home-barbara-holiday.webp (1200 x 960, Barbara with a stocking by the front window tree, from Conner's Dec 8 shop photos) and the Stationery and linens card is home-stationery-wall.webp (900 x 783, the full stationery and gift wrap wall). Both have 600 px wide versions (-600.webp) served through srcset and sizes, were converted from the iPhone's Display P3 color to sRGB so colors don't look washed out, and the Barbara photo uses object-position 65% so she stays in frame on phones. home-barbara-corgi.webp and home-stationery.webp stay in `public/images/` so they can be switched back after the holidays.
 
+Dec 13, 2026 swap: Home "Meet Barbara" photo is now home-barbara-window.webp (900 x 1200 portrait, Barbara holding a stocking with an angel on it beside the tall window tree, from IMG_1989, Barbara's pick), with a 600 px version through srcset. Converted from Display P3 to sRGB. It is shown whole, never cropped: the `ph--portrait` class keeps the slot height (440 px desktop, 360 px phone) and lets the width follow the 3:4 photo (330 px and 270 px), centered in the column. home-barbara-holiday.webp and home-barbara-corgi.webp stay in `public/images/` for swapping back; to go back to a landscape photo, drop `ph--portrait` from the img.
+
 The file names below use `.jpg` to match those comments. When you export, save WebP (for example `home-hero-interior.webp`) and use that name in the `<img>` tag.
 
 ## Expected files
